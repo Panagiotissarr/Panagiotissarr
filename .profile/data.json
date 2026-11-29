@@ -1,25 +1,25 @@
 {
- "key": "f35fba90",
+ "key": "60e0a459",
  "stars": 3,
- "contributions": 557,
- "repos": 28,
+ "contributions": 475,
+ "repos": 22,
  "followers": 3,
  "languages": [
   [
    "JavaScript",
-   1867262
+   1394256
   ],
   [
    "HTML",
-   979807
+   935191
   ],
   [
    "TypeScript",
-   849534
+   828071
   ],
   [
    "CSS",
-   219664
+   174758
   ],
   [
    "Rust",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 1,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 13,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 14,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -141,14 +104,27 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 28,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 5
  },
  "pins": [],
@@ -195,15 +171,6 @@
    "topics": []
   },
   {
-   "name": "knoiren-browser",
-   "url": "https://github.com/Panagiotissarr/knoiren-browser",
-   "text": "A singlefile node proxy + browser with extreme compatibility that is better than scramjet / ultraviolet level proxies.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
    "name": "VoidLatch",
    "url": "https://github.com/Panagiotissarr/VoidLatch",
    "text": "A small, standalone tool for learning how dll injection works.",
@@ -234,24 +201,6 @@
    "name": "proxy-server",
    "url": "https://github.com/Panagiotissarr/proxy-server",
    "text": "A Proxy Server for Browser.sarris.dev and for local machines.",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "browser",
-   "url": "https://github.com/Panagiotissarr/browser",
-   "text": "Browser desinged for Vercel and stuff (Altior fork)",
-   "fork": true,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "obby",
-   "url": "https://github.com/Panagiotissarr/obby",
-   "text": "Run Obsidian's desktop app in a standard browser — with Vercel as saving",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
@@ -350,30 +299,12 @@
    "topics": []
   },
   {
-   "name": "low-end",
-   "url": "https://github.com/Panagiotissarr/low-end",
-   "text": "A Lower end website of mine for older devices",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
-   "topics": []
-  },
-  {
    "name": "panagiotissarr.github.io",
    "url": "https://github.com/Panagiotissarr/panagiotissarr.github.io",
    "text": "Redirect to my new site",
    "fork": false,
    "stars": 0,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "Files",
-   "url": "https://github.com/Panagiotissarr/Files",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
    "topics": []
   },
   {
@@ -401,15 +332,6 @@
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Project-Cearch",
-   "url": "https://github.com/Panagiotissarr/Project-Cearch",
-   "text": "Yet Another Search Engine (Not working ): )",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
