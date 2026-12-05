@@ -57,10 +57,6 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:cplusplusbuilder",
-            "label": "C++"
-          },
-          {
             "icon": "brand:lua",
             "label": "Lua"
           },
@@ -69,8 +65,8 @@
             "label": "JavaScript"
           },
           {
-            "icon": "brand:c",
-            "label": "C"
+            "icon": "brand:rust",
+            "label": "Rust"
           },
           {
             "icon": "brand:typescript",
