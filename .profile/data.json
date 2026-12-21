@@ -1,7 +1,7 @@
 {
- "key": "9a08fc0b",
+ "key": "72c7ecf",
  "stars": 3,
- "contributions": 465,
+ "contributions": 461,
  "repos": 23,
  "followers": 3,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "TypeScript",
-   828579
+   824955
   ],
   [
    "CSS",
@@ -104,18 +104,22 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 19,
     "today": false
    }
   ],
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
  "pins": [],
